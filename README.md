@@ -21,7 +21,7 @@
  |---|---| 
  | Languages | Java, JavaScript, Python, SQL | 
  | Frontend | React.js, HTML5, CSS3, Tailwind CSS | 
- | Backend | Node.js, Express.js, REST APIs | 
+ | Backend | Node.js, Express.js, REST APIs,JWT Authentication, RBAC, Socket.IO | 
  | Databases | MongoDB, MySQL, SQLite,DB2 | 
  | DevOps & Cloud | Docker, Docker Compose, GitHub Actions, Vercel, Render | 
  | Tools | Git, GitHub, Postman, VS Code | 
