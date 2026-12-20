@@ -70,7 +70,13 @@
  - Implemented GitHub Actions workflows for CI/CD. 
  - Deployed frontend applications using Vercel and backend services using Render. 
   🔗DOCKER HUB:[Docker Hub](https://hub.docker.com/u/samarthhanji17)
+
  --- 
+ ## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,python,react,nodejs,express,mongodb,mysql,docker,githubactions,git,github,html,css,tailwind,vscode&perline=8" />
+</p>
 
  ## 📚 Currently Learning 
 
